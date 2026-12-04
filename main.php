@@ -7,10 +7,10 @@ header('Access-Control-Allow-Headers: Content-Type');
 if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') { http_response_code(204); exit; }
 
 $creditBanner = [
-    'send_by'      => 'NOYON PK💫',
-    'telegram'     => 'AB CYBER Time 🌸',
+    'send_by'      => 'FX FREXY💫',
+    'telegram'     => 'FREXY 🌸',
     'script_type'  => 'OPEN Source SCRIPT ....!',
-    'public_link'  => 'https://t.me/Ab_CYBER424',
+    'public_link'  => 'https://t.me/FREXYxOFC',
 ];
 
 $raw = file_get_contents('php://input');
@@ -105,4 +105,4 @@ echo json_encode([
     'credit'      => $creditBanner,
     'response'    => json_decode($response, true) ?? $response,
 ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-#____ SEND BY :> NOYON PK 💫
+#____ SEND BY :> FX FREXY 💫
